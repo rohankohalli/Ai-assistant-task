@@ -1,0 +1,186 @@
+{
+  "app": {
+    "title": "Clinic bill review",
+    "clinicName": "Sabarmati Family Clinic, Ahmedabad"
+  },
+  "nav": {
+    "label": "Sections",
+    "bills": "Today's bills",
+    "rules": "What the AI has learned"
+  },
+  "common": {
+    "retry": "Try again",
+    "loading": "Loading…",
+    "saving": "Saving…",
+    "cancel": "Cancel",
+    "close": "Close",
+    "save": "Save changes",
+    "confirm": "Confirm",
+    "remove": "Remove"
+  },
+  "bills": {
+    "empty": "Nothing to review today.",
+    "allReviewed": "All of today's bills have been reviewed.",
+    "noMatches": "No bills match this filter.",
+    "loadError": "Could not load today's bills.",
+    "retryFailed_one": "Retry {{count}} failed save",
+    "retryFailed_other": "Retry {{count}} failed saves",
+    "failedBanner_one": "{{count}} bill could not be saved: {{ids}}.",
+    "failedBanner_other": "{{count}} bills could not be saved: {{ids}}.",
+    "summary": {
+      "pending": "Pending",
+      "risky": "Needs attention",
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "pendingTotal": "Pending total"
+    },
+    "filters": {
+      "label": "Filter bills",
+      "all": "All ({{count}})",
+      "pending": "Pending ({{count}})",
+      "risky": "Needs attention ({{count}})",
+      "approved": "Approved ({{count}})",
+      "rejected": "Rejected ({{count}})"
+    },
+    "selection": {
+      "selectAllPending": "Select all pending ({{count}})",
+      "selectBill": "Select bill {{id}} for {{patient}}",
+      "selectedCount_one": "{{count}} bill selected",
+      "selectedCount_other": "{{count}} bills selected",
+      "selectedTotal": "Total: {{amount}}",
+      "approveSelected": "Approve selected",
+      "clear": "Clear"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "visitType": {
+      "new": "New visit",
+      "follow_up": "Follow-up",
+      "previousVisit": "Last visit: {{date}}"
+    },
+    "payment": {
+      "cash": "Cash",
+      "upi": "UPI",
+      "card": "Card"
+    },
+    "patient": {
+      "age": "{{age}} yrs",
+      "noPhone": "No phone recorded"
+    },
+    "ai": {
+      "confidence": "{{percent}} sure",
+      "appliedRules": "Rules used:",
+      "riskBadge": "Needs review"
+    },
+    "risk": {
+      "possible_duplicate": "Possible duplicate",
+      "low_confidence": "AI unsure",
+      "high_amount": "High amount",
+      "suggested_rule_used": "Unconfirmed rule used",
+      "missing_info": "Missing info"
+    },
+    "lines": {
+      "item": "Item",
+      "qty": "Qty",
+      "unitPrice": "Rate",
+      "amount": "Amount",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "total": "Total"
+    },
+    "actions": {
+      "approve": "Approve",
+      "edit": "Edit",
+      "reject": "Reject"
+    },
+    "rejectedReason": "Rejected: {{reason}}",
+    "editDialog": {
+      "title": "Edit bill {{id}}",
+      "subtitle": "{{patient}} · {{doctor}}",
+      "description": "Item description",
+      "quantity": "Qty",
+      "unitPrice": "Rate (₹)",
+      "removeLine": "Remove line {{index}}",
+      "addLine": "Add line",
+      "discount": "Discount (₹)",
+      "subtotal": "Subtotal",
+      "newTotal": "New total",
+      "note": "Editing updates the bill amounts. You can approve it afterwards.",
+      "validation": {
+        "needLine": "A bill needs at least one line.",
+        "emptyDescription": "Every line needs a description.",
+        "invalidQty": "Quantity must be a whole number of 1 or more.",
+        "invalidPrice": "Rate must be a whole number of 0 or more.",
+        "invalidDiscount": "Discount must be a whole number between 0 and {{max}}."
+      }
+    },
+    "rejectDialog": {
+      "title": "Reject bill {{id}}",
+      "subtitle": "{{patient}} · {{amount}}",
+      "reasonLabel": "Reason for rejecting",
+      "reasonPlaceholder": "Explain what is wrong with this bill…",
+      "reasonRequired": "Please enter a reason for rejecting this bill.",
+      "quickReasons": "Quick reasons:",
+      "quickList": {
+        "duplicate": "Duplicate bill",
+        "wrongFee": "Wrong consultation fee",
+        "notDone": "Test or item not done",
+        "missingDiscount": "Missing eligible discount"
+      },
+      "submit": "Reject bill"
+    },
+    "bulkDialog": {
+      "title_one": "Approve {{count}} bill?",
+      "title_other": "Approve {{count}} bills?",
+      "summary_one": "You are about to approve {{count}} bill totalling {{amount}}.",
+      "summary_other": "You are about to approve {{count}} bills totalling {{amount}}.",
+      "riskWarning_one": "{{count}} selected bill has AI warnings. Make sure you have checked it before approving.",
+      "riskWarning_other": "{{count}} selected bills have AI warnings. Make sure you have checked them before approving.",
+      "confirm_one": "Approve {{count}} bill",
+      "confirm_other": "Approve {{count}} bills"
+    }
+  },
+  "rules": {
+    "empty": "The AI has not learned any rules yet.",
+    "loadError": "Could not load the learned rules.",
+    "retryFailed_one": "Retry {{count}} failed save",
+    "retryFailed_other": "Retry {{count}} failed saves",
+    "failedBanner_one": "{{count}} rule could not be saved: {{ids}}.",
+    "failedBanner_other": "{{count}} rules could not be saved: {{ids}}.",
+    "summary": {
+      "total": "Total rules",
+      "confirmed": "Confirmed",
+      "suggested": "Suggested"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "suggested": "Suggested — needs review"
+    },
+    "confidence": "{{percent}} sure",
+    "learnedFrom": "Learned from {{count}} corrections by {{by}}",
+    "dates": "First seen {{first}} · Last seen {{last}}",
+    "timesApplied_one": "Applied {{count}} time",
+    "timesApplied_other": "Applied {{count}} times",
+    "examples": "Example past bills:",
+    "actions": {
+      "confirm": "Confirm rule",
+      "remove": "Remove"
+    },
+    "removeDialog": {
+      "title": "Remove rule {{id}}?",
+      "body": "The AI will stop using this rule for future bills. Bills already created today will not change.",
+      "confirm": "Remove rule"
+    }
+  },
+  "errors": {
+    "NETWORK": "The save did not go through. Try again.",
+    "DUPLICATE": "A save is already in progress.",
+    "ALREADY_DECIDED": "This bill was already approved or rejected.",
+    "NOT_FOUND": "This item no longer exists.",
+    "INVALID": "The change is not valid. Check the values and try again.",
+    "UNKNOWN": "Something went wrong."
+  }
+}
