@@ -1,0 +1,186 @@
+{
+  "app": {
+    "title": "ક્લિનિક બિલ સમીક્ષા",
+    "clinicName": "સાબરમતી ફેમિલી ક્લિનિક, અમદાવાદ"
+  },
+  "nav": {
+    "label": "વિભાગો",
+    "bills": "આજના બિલ",
+    "rules": "AI એ શું શીખ્યું"
+  },
+  "common": {
+    "retry": "ફરી પ્રયાસ કરો",
+    "loading": "લોડ થઈ રહ્યું છે…",
+    "saving": "સાચવી રહ્યા છીએ…",
+    "cancel": "રદ કરો",
+    "close": "બંધ કરો",
+    "save": "ફેરફારો સાચવો",
+    "confirm": "પુષ્ટિ કરો",
+    "remove": "દૂર કરો"
+  },
+  "bills": {
+    "empty": "આજે સમીક્ષા માટે કોઈ બિલ નથી.",
+    "allReviewed": "આજના બધા બિલની સમીક્ષા થઈ ગઈ છે.",
+    "noMatches": "આ ફિલ્ટર સાથે કોઈ બિલ મેળ ખાતું નથી.",
+    "loadError": "આજના બિલ લોડ કરી શકાયા નથી.",
+    "retryFailed_one": "{{count}} નિષ્ફળ સેવ ફરી પ્રયાસ કરો",
+    "retryFailed_other": "{{count}} નિષ્ફળ સેવ ફરી પ્રયાસ કરો",
+    "failedBanner_one": "{{count}} બિલ સાચવી શકાયું નથી: {{ids}}.",
+    "failedBanner_other": "{{count}} બિલ સાચવી શકાયા નથી: {{ids}}.",
+    "summary": {
+      "pending": "બાકી",
+      "risky": "ધ્યાન જરૂરી",
+      "approved": "મંજૂર",
+      "rejected": "નામંજૂર",
+      "pendingTotal": "બાકી કુલ રકમ"
+    },
+    "filters": {
+      "label": "બિલ ફિલ્ટર કરો",
+      "all": "બધા ({{count}})",
+      "pending": "બાકી ({{count}})",
+      "risky": "ધ્યાન જરૂરી ({{count}})",
+      "approved": "મંજૂર ({{count}})",
+      "rejected": "નામંજૂર ({{count}})"
+    },
+    "selection": {
+      "selectAllPending": "બધા બાકી બિલ પસંદ કરો ({{count}})",
+      "selectBill": "{{patient}} નું બિલ {{id}} પસંદ કરો",
+      "selectedCount_one": "{{count}} બિલ પસંદ કર્યું",
+      "selectedCount_other": "{{count}} બિલ પસંદ કર્યા",
+      "selectedTotal": "કુલ: {{amount}}",
+      "approveSelected": "પસંદ કરેલા મંજૂર કરો",
+      "clear": "સાફ કરો"
+    },
+    "status": {
+      "pending": "બાકી",
+      "approved": "મંજૂર",
+      "rejected": "નામંજૂર"
+    },
+    "visitType": {
+      "new": "નવી મુલાકાત",
+      "follow_up": "ફોલો-અપ",
+      "previousVisit": "છેલ્લી મુલાકાત: {{date}}"
+    },
+    "payment": {
+      "cash": "રોકડ",
+      "upi": "UPI",
+      "card": "કાર્ડ"
+    },
+    "patient": {
+      "age": "{{age}} વર્ષ",
+      "noPhone": "ફોન નંબર નોંધાયેલ નથી"
+    },
+    "ai": {
+      "confidence": "{{percent}} ખાતરી",
+      "appliedRules": "વપરાયેલા નિયમો:",
+      "riskBadge": "સમીક્ષા જરૂરી"
+    },
+    "risk": {
+      "possible_duplicate": "શક્ય ડુપ્લિકેટ",
+      "low_confidence": "AI અચોક્કસ",
+      "high_amount": "વધુ રકમ",
+      "suggested_rule_used": "અપુષ્ટ નિયમ વપરાયો",
+      "missing_info": "ખૂટતી માહિતી"
+    },
+    "lines": {
+      "item": "વિગત",
+      "qty": "જથ્થો",
+      "unitPrice": "દર",
+      "amount": "રકમ",
+      "subtotal": "પેટા કુલ",
+      "discount": "ડિસ્કાઉન્ટ",
+      "total": "કુલ"
+    },
+    "actions": {
+      "approve": "મંજૂર કરો",
+      "edit": "ફેરફાર કરો",
+      "reject": "નામંજૂર કરો"
+    },
+    "rejectedReason": "નામંજૂર કારણ: {{reason}}",
+    "editDialog": {
+      "title": "બિલ {{id}} માં ફેરફાર કરો",
+      "subtitle": "{{patient}} · {{doctor}}",
+      "description": "વિગત",
+      "quantity": "જથ્થો",
+      "unitPrice": "દર (₹)",
+      "removeLine": "લાઇન {{index}} દૂર કરો",
+      "addLine": "નવી લાઇન ઉમેરો",
+      "discount": "ડિસ્કાઉન્ટ (₹)",
+      "subtotal": "પેટા કુલ",
+      "newTotal": "નવી કુલ રકમ",
+      "note": "ફેરફાર કરવાથી બિલની રકમ અપડેટ થાય છે. તમે પછી તેને મંજૂર કરી શકો છો.",
+      "validation": {
+        "needLine": "બિલમાં ઓછામાં ઓછી એક લાઇન હોવી જોઈએ.",
+        "emptyDescription": "દરેક લાઇનમાં વિગત લખવી જરૂરી છે.",
+        "invalidQty": "જથ્થો 1 કે તેથી વધુ પૂર્ણ સંખ્યા હોવી જોઈએ.",
+        "invalidPrice": "દર 0 કે તેથી વધુ પૂર્ણ સંખ્યા હોવી જોઈએ.",
+        "invalidDiscount": "ડિસ્કાઉન્ટ 0 અને {{max}} ની વચ્ચેની પૂર્ણ સંખ્યા હોવી જોઈએ."
+      }
+    },
+    "rejectDialog": {
+      "title": "બિલ {{id}} નામંજૂર કરો",
+      "subtitle": "{{patient}} · {{amount}}",
+      "reasonLabel": "નામંજૂર કરવાનું કારણ",
+      "reasonPlaceholder": "આ બિલમાં શું ખોટું છે તે જણાવો…",
+      "reasonRequired": "કૃપા કરીને આ બિલ નામંજૂર કરવાનું કારણ લખો.",
+      "quickReasons": "ઝડપી કારણો:",
+      "quickList": {
+        "duplicate": "ડુપ્લિકેટ બિલ",
+        "wrongFee": "ખોટી કન્સલ્ટેશન ફી",
+        "notDone": "ટેસ્ટ અથવા વસ્તુ થઈ નથી",
+        "missingDiscount": "પાત્ર ડિસ્કાઉન્ટ બાકી છે"
+      },
+      "submit": "બિલ નામંજૂર કરો"
+    },
+    "bulkDialog": {
+      "title_one": "{{count}} બિલ મંજૂર કરવું?",
+      "title_other": "{{count}} બિલ મંજૂર કરવા?",
+      "summary_one": "તમે કુલ {{amount}} નું {{count}} બિલ મંજૂર કરવા જઈ રહ્યા છો.",
+      "summary_other": "તમે કુલ {{amount}} ના {{count}} બિલ મંજૂર કરવા જઈ રહ્યા છો.",
+      "riskWarning_one": "પસંદ કરેલ {{count}} બિલમાં AI ચેતવણીઓ છે. મંજૂર કરતાં પહેલાં તપાસી લો.",
+      "riskWarning_other": "પસંદ કરેલ {{count}} બિલમાં AI ચેતવણીઓ છે. મંજૂર કરતાં પહેલાં તપાસી લો.",
+      "confirm_one": "{{count}} બિલ મંજૂર કરો",
+      "confirm_other": "{{count}} બિલ મંજૂર કરો"
+    }
+  },
+  "rules": {
+    "empty": "AI એ હજી સુધી કોઈ નિયમ શીખ્યો નથી.",
+    "loadError": "શીખેલા નિયમો લોડ કરી શકાયા નથી.",
+    "retryFailed_one": "{{count}} નિષ્ફળ સેવ ફરી પ્રયાસ કરો",
+    "retryFailed_other": "{{count}} નિષ્ફળ સેવ ફરી પ્રયાસ કરો",
+    "failedBanner_one": "{{count}} નિયમ સાચવી શકાયો નથી: {{ids}}.",
+    "failedBanner_other": "{{count}} નિયમો સાચવી શકાયા નથી: {{ids}}.",
+    "summary": {
+      "total": "કુલ નિયમો",
+      "confirmed": "પુષ્ટ કરેલા",
+      "suggested": "સૂચવેલા"
+    },
+    "status": {
+      "confirmed": "પુષ્ટ",
+      "suggested": "સૂચવેલું — સમીક્ષા જરૂરી"
+    },
+    "confidence": "{{percent}} ખાતરી",
+    "learnedFrom": "{{by}} દ્વારા {{count}} સુધારાઓમાંથી શીખ્યું",
+    "dates": "પ્રથમ વખત {{first}} · છેલ્લે {{last}}",
+    "timesApplied_one": "{{count}} વખત લાગુ",
+    "timesApplied_other": "{{count}} વખત લાગુ",
+    "examples": "ઉદાહરણ તરીકે જૂના બિલ:",
+    "actions": {
+      "confirm": "નિયમ પુષ્ટ કરો",
+      "remove": "દૂર કરો"
+    },
+    "removeDialog": {
+      "title": "નિયમ {{id}} દૂર કરવો?",
+      "body": "AI ભવિષ્યના બિલ માટે આ નિયમનો ઉપયોગ બંધ કરશે. આજે બનેલા બિલ બદલાશે નહીં.",
+      "confirm": "નિયમ દૂર કરો"
+    }
+  },
+  "errors": {
+    "NETWORK": "સેવ પૂર્ણ થયું નથી. ફરી પ્રયાસ કરો.",
+    "DUPLICATE": "એક સેવ પહેલેથી ચાલુ છે.",
+    "ALREADY_DECIDED": "આ બિલ પહેલેથી મંજૂર અથવા નામંજૂર થઈ ગયું છે.",
+    "NOT_FOUND": "આ વસ્તુ હવે ઉપલબ્ધ નથી.",
+    "INVALID": "ફેરફાર માન્ય નથી. વિગતો તપાસી ફરી પ્રયાસ કરો.",
+    "UNKNOWN": "કંઈક ખોટું થયું."
+  }
+}
